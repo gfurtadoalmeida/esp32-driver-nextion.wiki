@@ -4,9 +4,11 @@
 * The code must run on any ESP32+ hardware.
 * Create tests for every new functionality.
 
-## Dependencies
+## Malloc Usage
 
-* [iot-lib-nextion](https://github.com/gfurtadoalmeida/iot-lib-nextion): portable Nextion library.
+* nextion_driver_install
+* nextion_system_get_text
+* nextion_component_get_text
 
 ## Project Structure
 
@@ -14,7 +16,6 @@
 /
 |-- components
     |-- nextion             : The driver
-        | external          : External libraries
         |-- include         : Includes that can be used by dependent projects
         |-- private_include : Includes that only the driver can use
         |-- src             : Where ".c" files resides
