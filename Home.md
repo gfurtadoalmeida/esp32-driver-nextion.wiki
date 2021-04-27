@@ -2,7 +2,7 @@
 
 * Core:
   * Follow the [ESP-IDF code conventions](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/contribute/style-guide.html).
-  * Must run on any ESP32+ hardware.
+  * The code must run on any ESP32+ hardware.
   * Create tests for every new functionality.
 * Examples:
   * Must have an HMI file.
@@ -27,6 +27,7 @@
             | -- nextion
                  |-- hmi    : Nextion display project used for testing
 |-- examples                : Usage examples
+    |-- hmis                : Usage examples HMI files
 |-- main                    : Where debugging happens
 |-- test                    : Test runner
 ```
