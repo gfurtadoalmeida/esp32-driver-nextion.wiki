@@ -1,8 +1,12 @@
 ## Development Guidelines
 
-* Follow the [ESP-IDF code conventions](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/contribute/style-guide.html).
-* The code must run on any ESP32+ hardware.
-* Create tests for every new functionality.
+* Core:
+  * Follow the [ESP-IDF code conventions](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/contribute/style-guide.html).
+  * Must run on any ESP32+ hardware.
+  * Create tests for every new functionality.
+* Examples:
+  * Must have an HMI file.
+  * HMI must use the basic display version unless an advanced feature is needed.
 
 ## Malloc Usage
 
