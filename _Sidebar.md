@@ -9,3 +9,4 @@
   * [Drawing](Functions-Drawing)
   * [EEPROM](Functions-EEPROM)
   * [Page](Functions-Page)
+  * [System](Functions-System)
