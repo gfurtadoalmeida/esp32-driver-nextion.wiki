@@ -6,3 +6,4 @@
 * Functions:
   * [Core](Functions-Core)
   * [Component](Functions-Component)
+  * [Drawing](Functions-Drawing)
