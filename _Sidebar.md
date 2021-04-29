@@ -8,3 +8,4 @@
   * [Component](Functions-Component)
   * [Drawing](Functions-Drawing)
   * [EEPROM](Functions-EEPROM)
+  * [Page](Functions-Page)
