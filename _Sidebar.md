@@ -5,3 +5,4 @@
 * [Testing](Testing)
 * Functions:
   * [Core](Functions-Core)
+  * [Component](Functions-Component)
