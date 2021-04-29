@@ -10,3 +10,4 @@
   * [EEPROM](Functions-EEPROM)
   * [Page](Functions-Page)
   * [System](Functions-System)
+  * [Waveform](Functions-Waveform)
