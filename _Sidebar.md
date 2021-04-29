@@ -3,3 +3,5 @@
 * [Building](Building)
 * [Debugging](Debugging)
 * [Testing](Testing)
+* Functions:
+  * [Core](Functions-Core)
