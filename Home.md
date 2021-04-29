@@ -27,7 +27,7 @@
             | -- nextion
                  |-- hmi    : Nextion display project used for testing
 |-- examples                : Usage examples
-    |-- hmi                 : Usage examples HMI files
+    |-- hmi                 : Nextion display project used by the examples
 |-- main                    : Where debugging happens
 |-- test                    : Test runner
 ```
