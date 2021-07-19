@@ -4,7 +4,7 @@ Upload [test_display.hmi](../blob/master/components/nextion/test/nextion/hmi/) o
 
 The task watchdog for CPU0 is disabled on the test project. It is needed so we can interact with the test tool.  
 
-The baudrate is set to 9600 on the display ```program.s``` and ESP32 [common_infra_test.h](../blob/master/components/nextion/test/common_infra_test.h)
+The baudrate is set to 115200 on the display ```program.s``` and ESP32 [common_infra_test.h](../blob/master/components/nextion/test/common_infra_test.h)
 
 ## On VS Code
 
