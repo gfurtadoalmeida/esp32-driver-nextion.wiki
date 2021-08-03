@@ -6,4 +6,4 @@
 
 ## Baud Rate
 
-Set the baud rate on the device ```program.s``` using either ```baud``` or ```bauds``` command; this library does not have automatic baud rate detection.
+Set the baud rate on the device ```program.s``` using either ```baud``` or ```bauds``` command; **this library does not have automatic baud rate detection**.
