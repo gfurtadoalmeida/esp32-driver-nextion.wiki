@@ -2,7 +2,9 @@
 
 * Core:
   * Follow the [ESP-IDF code conventions](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/contribute/style-guide.html).
-  * The code must run on any ESP32+ hardware.
+  * The code must support any [ESP32 module](https://www.espressif.com/en/products/modules).
+  * Use fixed [fixed-width integer types](https://en.wikipedia.org/wiki/C_data_types#stdint.h).
+  * Do not hide pointers behind typedefs.
   * Create tests for every new functionality.
 * Examples:
   * Must have an HMI file.
@@ -19,15 +21,13 @@
 ```text
 /
 |-- components
-    |-- nextion             : The driver
-        |-- include         : Includes that can be used by dependent projects
-        |-- private_include : Includes that only the driver can use
-        |-- src             : Where ".c" files resides
-        |-- test            : Tests
+    |-- esp32_driver_nextion : The driver
+        |-- include          : Includes that can be used by dependent projects
+        |-- private_include  : Includes that only the driver can use
+        |-- src              : Where ".c" files resides
+        |-- test             : Tests
             | -- nextion
-                 |-- hmi    : Nextion display project used for testing
-|-- examples                : Usage examples
-    |-- hmi                 : Nextion display project used by the examples
-|-- main                    : Where debugging happens
-|-- test                    : Test runner
+                 |-- hmi     : Nextion display project used for testing
+|-- main                     : Where debugging happens
+|-- test                     : Test runner
 ```
