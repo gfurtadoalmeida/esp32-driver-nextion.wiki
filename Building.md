@@ -1,6 +1,6 @@
 ## Requirements
 
-* [CMake](https://cmake.org/): 3.13+, must be on PATH environment variable.
+* [CMake](https://cmake.org/): 3.5+, must be on PATH environment variable.
 * [ESP-IDF](https://github.com/espressif/esp-idf): use the last stable one.
 
 ## On VS Code
